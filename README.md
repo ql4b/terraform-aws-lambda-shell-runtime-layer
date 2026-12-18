@@ -2,6 +2,8 @@
 
 A Terraform module that publishes a Lambda Layer containing a custom runtime for executing shell functions on AWS Lambda with minimal cold-start overhead.
 
+Companion post: [A Terraform Module for Shell Functions on Lambda](https://cloudless.sh/log/lambda-runtime-layer/) on the cloudless blog: how the runtime layer turns shell scripts into Lambda functions with sub-20ms cold starts.
+
 ```bash
 run () {
     curl -Ss https://wttr.in/?format=3
@@ -365,3 +367,5 @@ No resources.
 | <a name="output_layer_arn"></a> [layer\_arn](#output\_layer\_arn) | Lambda layer ARN |
 | <a name="output_layer_version"></a> [layer\_version](#output\_layer\_version) | Lambda layer version |
 <!-- END_TF_DOCS -->
+
+<img src="https://ql4b.net/p.gif?s=readme&i=terraform-aws-lambda-shell-runtime-layer" width="1" height="1" alt="">
